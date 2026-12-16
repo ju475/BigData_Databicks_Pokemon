@@ -2,13 +2,13 @@
 
 Durée : **2h45** · Niveau : débutant · Thème : pipeline de données en architecture médaillon
 
-## À faire AVANT la séance (10 minutes)
+## À faire avant la séance (10 minutes)
 
 1. Créez un compte **Databricks Free Edition** : https://www.databricks.com/learn/free-edition
    - Inscription avec email (code de vérification) ou Google/Microsoft
    - Choisissez bien **Free Edition** (et non l'essai gratuit de 14 jours)
 2. Connectez-vous une première fois et vérifiez que vous arrivez sur votre workspace.
-3. Téléchargez les fichiers du TP : `LIEN_VERS_LE_DEPOT_OU_ZIP`
+3. Lien vers le dépôt du TP : https://github.com/ju475/BigData_Databicks_Pokemon
 
 > 💡 Faites-le à l'avance : la création de compte peut prendre du temps.
 
@@ -20,7 +20,7 @@ Durée : **2h45** · Niveau : débutant · Thème : pipeline de données en arch
 2. **Lancer le setup**
    - Ouvrez `00_setup`, cliquez sur **Run all**
    - Vous devez voir « 🥳 Tout est prêt ! » (en cas de ❌, suivez le message affiché)
-3. **Importer le dashboard** (même geste que l'étape 1) : `chen_dashboard.lvdash.json`
+3. **Importer le dashboard** (même procédure que l'étape 1) : `chen_dashboard.lvdash.json`
 4. **Ouvrir le TP** et suivez le fil de l'histoire
 
 ## Problèmes fréquents
