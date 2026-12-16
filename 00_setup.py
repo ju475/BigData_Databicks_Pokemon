@@ -15,13 +15,13 @@
 
 # --- Paramètres (enseignant : adapter l'URL ci-dessous) ---
 # Dépôt public contenant les fichiers du TP (URL "raw", sans slash final)
-SOURCE_URL = "https://github.com/ju475/BigData_Databicks_Pokemon/upload"
+SOURCE_URL = "https://raw.githubusercontent.com/ju475/BigData_Databicks_Pokemon/main"
 
 FICHIERS = [
     "suspects.csv",
     "inventaire_labo.csv",
     "agendas.json",
-    "backup/pokedex_backup.json",   # copie de secours de l'API
+    "pokedex_backup.json",   # copie de secours de l'API
 ]
 
 SCHEMA = "pokemon_chen"
@@ -111,6 +111,7 @@ display(dbutils.fs.ls(BASE_PATH))
 # COMMAND ----------
 
 # MAGIC %md
+# MAGIC Pour l'instant pas faisable
 # MAGIC ### 📊 Dernière étape : le tableau de bord du Professeur Chen
 # MAGIC 1. Dans le menu de gauche, ouvrez **Workspace**
 # MAGIC 2. Cliquez sur **Create** (ou les trois points d'un dossier) → **Import**
