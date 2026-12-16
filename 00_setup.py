@@ -15,7 +15,7 @@
 
 # --- Paramètres (enseignant : adapter l'URL ci-dessous) ---
 # Dépôt public contenant les fichiers du TP (URL "raw", sans slash final)
-SOURCE_URL = "https://github.com/ju475/BigData_Databicks_Pokemon"
+SOURCE_URL = "https://github.com/ju475/BigData_Databicks_Pokemon/upload"
 
 FICHIERS = [
     "suspects.csv",
