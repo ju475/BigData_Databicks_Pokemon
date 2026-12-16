@@ -147,7 +147,7 @@ print(f"{len(pokemons)} Pokémon récupérés")
 # 🛟 PLAN B : si l'API ne répond pas (réseau, quota), exécutez cette cellule
 # à la place de la précédente : elle charge une copie de secours fournie.
 #
-# pokemons = json.load(open(f"{BASE_PATH}/backup/pokedex_backup.json"))
+# pokemons = json.load(open(f"{BASE_PATH}/pokedex_backup.json"))
 
 # COMMAND ----------
 
